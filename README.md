@@ -1,5 +1,7 @@
 # 🎾 BreakPoint
  
+🌐 [Click to read in English](README.en.md)
+ 
 Aplicación móvil para que los tenistas registren sus partidos, hagan seguimiento a sus resultados, fortalezas y oportunidades, y las de sus rivales, y reciban un plan para los siguientes encuentros.
  
 🔗 **Pruébala en línea:** [breakpoint-tau.vercel.app](https://breakpoint-tau.vercel.app/) (versión web; el usuario y la contraseña de prueba ya vienen precargados).
